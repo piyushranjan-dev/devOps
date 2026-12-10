@@ -1,0 +1,14 @@
+Command	             Purpose
+git --version	Check Git version
+git config --global user.name "Piyush Ranjan"	Set username
+git config --global user.email "your-email@gmail.com"	Set email
+git config --list	View all configurations
+git config user.name	Check username
+git config user.email	Check email
+git config --global init.defaultBranch main	Set default branch
+git help	Open Git help
+git init	Initialize a Git repository
+git clone URL	Copy remote repository locally
+git clone URL folder-name	Clone into a specific folder
+git status	Check repository status
+git status -s	Short status output
